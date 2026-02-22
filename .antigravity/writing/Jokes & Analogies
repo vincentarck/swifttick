@@ -1,0 +1,38 @@
+Kategori C: The "Human" Jokes & Analogies (Raw Text Examples)
+Berikut adalah kumpulan analogi unik dan humor teknis yang membandingkan konsep sistem kompleks dengan pengalaman manusia sehari-hari.
+
+--- START TEXT BLOCK: KATEGORI C (HUMAN ANALOGIES) ---
+
+"Networking is like the Postal System or Plumbing (a series of tubes). Data moves through paths and can be subject to congestion, just like road traffic."    
+
+"Building a robust web app is like construction: Approach A is spring cleaning, approach B is a kitchen remodel, and Approach C is trying to fit a 500-person office building in a living room—that requires a re-write of physics."    
+
+"User Interfaces and APIs are the buttons and switches on a car dashboard. A driver uses them to control the vehicle without needing to understand the internal mechanics of the engine or transmission."    
+
+"Software is like a garden: you need to maintain it or it will stop bearing fruit. You can't just plant all year; much of the work is about tending to the things already there."    
+
+"Space and time trade-offs: It's like buttering popcorn. Either you use a big bowl and toss it quickly, or you have to take more time to do it in a smaller bowl."    
+
+"Security and Attack Surfaces are like car doors and locks. Entry points must be secured to prevent unauthorized access, much like physical security for a vehicle."    
+
+"Developing software in a team is like a shared apartment: If some people keep buying new fancy shining things, and others keep cleaning up their mess, there's gonna be trouble."    
+
+"Requirement clarity: Need to handle like Dementor siege of Hogwarts. No POST on Sundays."    
+
+"Over-engineered code looks like russian dolls: had many layers to it, and some of the abstractions offered no value."    
+
+"Legacy Code performance: Owning a website can be like owning a commercial airline with an aging fleet of jumbo-jets."    
+
+"Refactoring: A comment is an invitation for refactoring. If you have to explain it, the 'house' is already messy."    
+
+"Hype Cycle Politics: Use something that non-technical people who sign your checks have heard of (ChatGPT), don't understand, but trust for reasons you don't understand. When it fails, explain it as 'group regret'."    
+
+"Technical Debt in shared flats: You can't furnish a house with only fancy shining things. You also need boring, practical things like toilet paper and cleaning supplies."    
+
+"Data dimensionality: Using DnD (Dungeons & Dragons) to explain sparsity—'I don't understand more than three dimensions!'"    
+
+--- END TEXT BLOCK: KATEGORI C ---
+
+Analogi "apartemen bersama" (shared apartment) untuk pengembangan tim adalah contoh luar biasa dari penggunaan empati sosial untuk menjelaskan masalah teknis. Dengan membandingkan alat baru yang mengilap dengan "fancy shining things" dan pemeliharaan kode dengan "cleaning supplies" atau "toilet paper," penulis secara halus mengomunikasikan nilai dari pekerjaan yang tidak glamor namun esensial. Ini membantu dalam membangun "Ops Pride" atau kebanggaan operasional yang sering kali hilang dalam budaya yang terlalu memuja fitur baru.   
+
+Analogi "buttering popcorn" untuk trade-off ruang dan waktu (space-time tradeoff) memberikan visualisasi instan tentang bagaimana keterbatasan sumber daya memaksa perubahan strategi eksekusi. Demikian pula, penggunaan referensi budaya pop seperti "Dementor siege of Hogwarts" untuk beban sistem atau "No POST on Sundays" memberikan lapisan humor yang berfungsi sebagai pelepas stres sekaligus memperjelas batasan sistem (system boundaries).   

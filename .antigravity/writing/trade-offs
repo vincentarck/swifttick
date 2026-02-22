@@ -1,0 +1,38 @@
+Kategori B: The Trade-off Framework (Raw Text Examples)
+Berikut adalah ekstraksi kalimat yang menunjukkan perbandingan teknologi dan kerangka pengambilan keputusan yang mempertimbangkan batasan bisnis dan operasional.
+
+--- START TEXT BLOCK: KATEGORI B (TRADE-OFF FRAMEWORK) ---
+
+"Two-dimensional tradeoffs always disappoint someone. You can usually make a tradeoff that doesn’t disappoint anyone by introducing a new dimension."    
+
+"In the 'quick vs safe deployment' tradeoff, the additional dimension is decoupling feature activation ('release') from shipping the code necessary to enable that feature ('deployment')."    
+
+"Dev vs Ops is a separation of concerns. If your concern is building new features... you're a dev. If your concern is building core services and protecting their ability to serve customers (including against your own developers): you are, in fact, in ops."    
+
+"Standardizing hiring and training process focused on the smallest possible number of programming languages. Introducing new languages is counter to that goal. Each additional programming language reduces the investment into the more frequently used programming languages across the organization."    
+
+"The missing dimension is usually only evident in the details, so you need to force people to be precise about their needs. Seeing dimensions is the same as seeing layers of context."    
+
+"Tech Debt and the Pragmatic Middle Ground: Finding a balance between shipping quickly and maintaining code quality. Identify a middle ground for managing technical debt."    
+
+"Moving Fast without Breaking Things: How to navigate the tension between speed and stability."    
+
+"Introducing new languages is counter to that goal. The team is telling Infrastructure that they'll take responsibility for all atypical work. However, the Infrastructure team has heard this promise before, and frequently ends up owning tools in new languages."    
+
+"My strategy of saying 'no' is I don't say 'no'. I say, well, here's the trade-off. I can say 'yes'. So I can do this. But I need to solve this other project. For every project you're doing, every activity has an impact."    
+
+"Under-engineering comes from confidence that the issues are too small to worry about. Over-engineering looks like russian dolls: had many layers to it, and some of the abstractions offered no value."    
+
+"Space and time trade-offs in computer science: it's like buttering popcorn. either you use a big bowl and toss it quickly, or you have to take more time to do it in a smaller bowl."    
+
+"By including real-world usage as a dimension of the tradeoffs, you can usually identify a tradeoff that improves security without reducing usability."    
+
+"You rarely have the time to make things right, you take the time. And you do so, because you estimate that despite doing so will put you off the deadline, you expect it to be a good bet on the long run."    
+
+"Tradeoffs between renting cloud space and building your own. How constraints shape better systems."    
+
+--- END TEXT BLOCK: KATEGORI B ---
+
+Naratif trade-off yang kuat, seperti yang ditunjukkan oleh Will Larson, tidak berhenti pada perbandingan A vs B. Ia memperkenalkan konsep "dimensi baru" untuk memecah kebuntuan. Misalnya, dalam perdebatan antara Keamanan vs Kegunaan (Usability), penambahan dimensi "data penggunaan dunia nyata" memungkinkan tim untuk menghapus izin yang tidak digunakan tanpa mengganggu produktivitas pengguna. Ini adalah bentuk penulisan teknis yang memberikan solusi operasional, bukan sekadar teori.   
+
+Gergely Orosz menekankan "Pragmatic Middle Ground" dalam manajemen utang teknis (technical debt). Ia menggeser narasi dari "kita harus menulis kode bersih" menjadi "bagaimana kita menyeimbangkan kecepatan rilis dengan stabilitas jangka panjang berdasarkan tahap pertumbuhan perusahaan". Hal ini menunjukkan pemahaman mendalam bahwa keputusan teknis adalah keputusan bisnis yang disamarkan. Penggunaan istilah "bet on the long run" (bertaruh untuk jangka panjang) menegaskan bahwa engineering adalah tentang manajemen risiko dan estimasi probabilitas.   
